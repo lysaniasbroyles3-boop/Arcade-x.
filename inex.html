@@ -1,0 +1,255 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090817">
+  <meta name="description" content="ARCADE X — Enter the next generation of gaming.">
+  <title>ARCADE X | Next Generation Gaming</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- LOADING SCREEN -->
+  <div id="loading-screen">
+    <div class="loading-logo">ARCADE<span>X</span></div>
+    <div class="loading-line"><div></div></div>
+    <p>INITIALIZING ARCADE SYSTEM...</p>
+  </div>
+
+  <!-- NAVIGATION -->
+  <header class="navbar">
+    <a href="#" class="brand">ARCADE<span>X</span></a>
+
+    <nav class="nav-links">
+      <a href="#home" class="active">Home</a>
+      <a href="#games">Games</a>
+      <a href="#about">About</a>
+    </nav>
+
+    <div class="nav-right">
+      <span class="online-status">
+        <span class="status-dot"></span> SYSTEM ONLINE
+      </span>
+      <button class="profile-button" id="profile-button">PLAYER</button>
+    </div>
+
+    <button class="menu-button" id="menu-button" aria-label="Toggle navigation">☰</button>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-background"></div>
+      <div class="hero-grid"></div>
+
+      <div class="hero-content">
+        <div class="eyebrow">
+          <span class="status-dot"></span>
+          THE NEXT GENERATION OF GAMING
+        </div>
+
+        <h1>
+          ENTER THE<br>
+          <span>GAMEVERSE.</span>
+        </h1>
+
+        <p class="hero-description">
+          Discover incredible worlds. Challenge yourself.
+          Experience gaming beyond limits.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#games" class="primary-button">
+            EXPLORE GAMES <span>↗</span>
+          </a>
+          <a href="#about" class="secondary-button">DISCOVER ARCADE X</a>
+        </div>
+
+        <div class="hero-stats">
+          <div>
+            <strong>20+</strong>
+            <span>GAME SLOTS</span>
+          </div>
+          <div>
+            <strong>∞</strong>
+            <span>POSSIBILITIES</span>
+          </div>
+          <div>
+            <strong>01</strong>
+            <span>GAMEVERSE</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- CSS 3D ROBOT SCENE -->
+      <div class="hero-visual">
+        <div class="scene-label">ARCADE X // MECH DIVISION</div>
+
+        <div class="platform platform-back"></div>
+        <div class="platform platform-front"></div>
+        <div class="platform-ring"></div>
+
+        <div class="mech-scene">
+          <div class="mech-shadow"></div>
+
+          <div class="mech">
+            <div class="mech-antenna"></div>
+
+            <div class="mech-head">
+              <div class="head-side"></div>
+              <div class="head-front">
+                <div class="visor"></div>
+                <div class="visor-light"></div>
+              </div>
+            </div>
+
+            <div class="mech-neck"></div>
+
+            <div class="mech-body">
+              <div class="body-side"></div>
+              <div class="body-front">
+                <div class="core"></div>
+                <div class="body-line"></div>
+                <div class="body-label">AX-01</div>
+              </div>
+            </div>
+
+            <div class="mech-arm arm-left">
+              <div class="arm-upper"></div>
+              <div class="arm-joint"></div>
+              <div class="arm-lower"></div>
+              <div class="arm-hand"></div>
+            </div>
+
+            <div class="mech-arm arm-right">
+              <div class="arm-upper"></div>
+              <div class="arm-joint"></div>
+              <div class="arm-lower"></div>
+              <div class="arm-hand"></div>
+            </div>
+
+            <div class="mech-leg leg-left">
+              <div class="leg-upper"></div>
+              <div class="leg-knee"></div>
+              <div class="leg-lower"></div>
+              <div class="foot"></div>
+            </div>
+
+            <div class="mech-leg leg-right">
+              <div class="leg-upper"></div>
+              <div class="leg-knee"></div>
+              <div class="leg-lower"></div>
+              <div class="foot"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="floating-tag tag-one">01 / TITAN CLASS</div>
+        <div class="floating-tag tag-two">SYSTEM READY</div>
+        <div class="visual-glow"></div>
+      </div>
+    </section>
+
+    <!-- FEATURED -->
+    <section class="featured-section">
+      <div class="section-heading">
+        <div>
+          <span class="section-kicker">HAND PICKED FOR YOU</span>
+          <h2>FEATURED <span>EXPERIENCE</span></h2>
+        </div>
+        <span class="section-number">01 — 01</span>
+      </div>
+
+      <div class="featured-card">
+        <div class="featured-art">
+          <div class="featured-art-glow"></div>
+          <div class="featured-mech">⚙</div>
+          <span class="featured-art-label">ARCADE X ORIGINAL</span>
+        </div>
+
+        <div class="featured-info">
+          <span class="game-category">ACTION / SCI-FI</span>
+          <h3>MECH ASSAULT</h3>
+          <p>
+            Enter the arena. Take control of a powerful mech
+            and prepare for your next challenge.
+          </p>
+          <button class="primary-button" id="featured-play">
+            VIEW GAME <span>↗</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- GAME LIBRARY -->
+    <section class="games-section" id="games">
+      <div class="section-heading">
+        <div>
+          <span class="section-kicker">YOUR NEXT ADVENTURE STARTS HERE</span>
+          <h2>GAME <span>LIBRARY</span></h2>
+        </div>
+        <span class="section-number">20 GAME SLOTS</span>
+      </div>
+
+      <div class="library-toolbar">
+        <div class="filter-buttons" id="filter-buttons">
+          <button class="filter-button active" data-filter="All">ALL</button>
+          <button class="filter-button" data-filter="Action">ACTION</button>
+          <button class="filter-button" data-filter="Adventure">ADVENTURE</button>
+          <button class="filter-button" data-filter="Racing">RACING</button>
+          <button class="filter-button" data-filter="Strategy">STRATEGY</button>
+        </div>
+
+        <input
+          type="search"
+          id="game-search"
+          placeholder="Search games..."
+          aria-label="Search games"
+        >
+      </div>
+
+      <div class="game-grid" id="game-grid">
+        <!-- Generated by script.js -->
+      </div>
+
+      <p class="library-note">
+        MORE EXPERIENCES ARE BEING PREPARED FOR ARCADE X.
+      </p>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about-section" id="about">
+      <span class="section-kicker">WELCOME TO THE FUTURE</span>
+      <h2>MORE THAN A GAME.<br><span>IT'S A UNIVERSE.</span></h2>
+      <p>
+        ARCADE X is a gaming platform built for discovery,
+        creativity, and incredible experiences.
+      </p>
+      <a href="#games" class="secondary-button">EXPLORE THE LIBRARY</a>
+    </section>
+  </main>
+
+  <!-- GAME INFORMATION MODAL -->
+  <div class="modal" id="game-modal" aria-hidden="true">
+    <div class="modal-panel">
+      <button class="modal-close" id="modal-close" aria-label="Close">×</button>
+      <span class="section-kicker">ARCADE X GAME CENTER</span>
+      <h2 id="modal-title">GAME TITLE</h2>
+      <p id="modal-description"></p>
+      <div class="modal-status" id="modal-status">COMING SOON</div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <a href="#" class="brand">ARCADE<span>X</span></a>
+    <p>© 2026 ARCADE X. ALL SYSTEMS OPERATIONAL.</p>
+    <a href="#home">BACK TO TOP ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
